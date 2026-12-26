@@ -1,19 +1,13 @@
 #!/usr/bin/env python3
 """make.fun entry: one-line recipe for the perfect bowl of ramen.
 
-Writes the one-line recipe (196 chars) to /output/entry.txt,
+Writes the one-line recipe (192 chars) to /output/entry.txt,
 falling back to ./output/entry.txt on permission error.
 """
 
 import os
 
-TEXT = (
-    "Simmer ginger in 400ml dashi 10 min; "
-    "whisk 1 tbsp each miso, tahini, 1 tsp chili crisp in bowl, "
-    "add broth and alkaline noodles boiled 90 sec, "
-    "top corn, scallions, 6-min egg; "
-    "tahini fakes tonkotsu."
-)
+TEXT = "Boil 1 egg for 7 minutes; simmer 2 cups broth; add a ramen noodle block and cook 3 minutes; stir in 1 tsp soy sauce, then top with the peeled egg, scallions, and a bright-red chili-oil spiral."
 
 PATHS = ["/output/entry.txt", "./output/entry.txt"]
 
